@@ -6,7 +6,7 @@ matrices, derives multi-horizon probabilities of default via Bayesian
 shrinkage to published S&P long-run averages, and flags issuers showing
 forward-looking deterioration.
 
-**Live demo:** _(add Streamlit Cloud URL after deployment — see `Deployment` below)_
+**Live demo:** https://terrin-credit-tracker.streamlit.app
 
 **Built with:** Python, pandas, matplotlib, seaborn, Streamlit, pytest.
 
