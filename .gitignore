@@ -39,3 +39,9 @@ chart_*.png
 # --- Personal notes (not for public repo) ---------------------------------
 *.docx
 *.doc
+
+# --- Claude Code local settings -------------------------------------------
+# settings.local.json holds per-machine permission grants and is not meant
+# to be shared. (settings.json, if it exists, IS shareable — project-level
+# Claude config like MCP servers or custom commands.)
+.claude/settings.local.json
